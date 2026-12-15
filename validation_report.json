@@ -1,0 +1,18 @@
+{
+  "rows": 10000,
+  "columns": 24,
+  "unique_hawb": 10000,
+  "unique_shipments": 5538,
+  "shipments_with_multiple_hawbs": 2922,
+  "co2e_total_tonnes": 13536.935759,
+  "max_formula_difference_tonnes": 4.999833600471959e-07,
+  "shipment_level_attributes_consistent": true,
+  "missing_values": {
+    "SOLD_TO_NAME": 40,
+    "INCO_TERM_GID": 30,
+    "SHIP_TO_LOC_TYPE": 20,
+    "\u00d8 CO2e WTW (g/tonne-km)": 12
+  },
+  "synthetic_only": true,
+  "seed": 20261208
+}

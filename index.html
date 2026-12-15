@@ -182,6 +182,19 @@
     </section>
   </main>
   <footer class="footer wrap"><span>© 2026 ABHIJEET SALIMATH</span><span>BUILT WITH CURIOSITY, NOT CONFIDENTIAL DATA.</span><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
+  <script>
+  // Always start the homepage at the top when opened directly.
+  if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+  }
+
+  window.addEventListener("pageshow", function () {
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  });
+</script>
+
+<script src="script.js"></script>
 </body>
 </html>
